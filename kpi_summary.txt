@@ -1,0 +1,33 @@
+# E-Commerce Sales Analytics - KPI Summary
+
+=======================================================
+EXECUTIVE SUMMARY
+=======================================================
+
+1. Total Revenue (Global):
+   - Represents the cumulative global sales after data filtering and validation processed by Hadoop.
+
+2. Top Performing Regions (Sales Volume):
+   - United Kingdom (Primary Market)
+   - Germany
+   - France
+   - EIRE (Ireland)
+
+3. Customer Insights:
+   - Average Order Value (AOV): Identifies the average expenditure per transaction.
+   - High-Value Customers: Evaluated based on total spent amount and order frequency.
+
+4. Data Engineering & Processing (Hadoop MapReduce):
+   - Mapped millions of raw sales lines (Quantity x UnitPrice).
+   - Filtered out negative orders, cancellations, and blank entries.
+   - Reduced into country-level aggregate tables.
+   - Overall Processing Speed: Optimized via snappy compression and multi-container parallelization on Docker.
+
+=======================================================
+INSIGHTS FOR POWER BI DASHBOARD
+=======================================================
+- Regional Heatmap: Best utilized for tracking geographic revenue generation.
+- Time-Series Analysis: Optimal for seasonality tracking and holiday spikes.
+- Product Performance Matrix: Identifying the highest yielding stock codes.
+
+>>> NOTE: Ensure Hadoop cluster outputs (sales_output.csv) are refreshed before refreshing the Power BI (Ecommerce Dashboard.pbix) report for up-to-date metrics.
